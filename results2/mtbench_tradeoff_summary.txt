@@ -1,0 +1,14 @@
+MT-Bench tradeoff collection complete.
+
+questions=/Users/erin/Desktop/SDP2/EAGLE/EAGLE/data/mt_bench/question.jsonl
+policies=Lx,L0,L1,LinUCB
+repeats=3
+stress_workers=3
+run_metrics=results2/mtbench_tradeoff_run_metrics.csv
+policy_summary=results2/mtbench_tradeoff_policy_summary.csv
+flow_vs_quality_plot=results2/mtbench_tradeoff_flow_vs_quality.png
+tail_vs_quality_plot=results2/mtbench_tradeoff_tailp95_vs_quality.png
+
+Quality proxy = weighted mean base_accept from aggregated action diagnostics.
+Flow proxy = weighted mean retained_ratio from aggregated action diagnostics.
+Tail latency = P95 of per-question time_total_wall_sec.

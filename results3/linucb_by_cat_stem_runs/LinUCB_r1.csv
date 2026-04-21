@@ -1,0 +1,4 @@
+question_id,category,num_turns,per_turn_infer_sec_json,per_turn_tokens_json,time_sum_turns_sec,time_total_wall_sec,error
+141,stem,2,"[33.4537, 23.7494]","[121, 136]",57.2031,57.8659,
+142,stem,2,"[27.9167, 38.4252]","[123, 122]",66.3419,66.6408,
+143,stem,2,"[23.4133, 39.8873]","[139, 103]",63.3005,63.6696,

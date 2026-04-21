@@ -1,0 +1,17 @@
+question_id,category,num_turns,per_turn_infer_sec_json,per_turn_tokens_json,time_sum_turns_sec,time_total_wall_sec,error
+81,writing,2,,,,1.6327,500 Server Error: Internal Server Error for url: https://uu858080-8053-38c4bebb.westc.seetacloud.com:8443/session/create
+82,writing,2,,,,0.2432,500 Server Error: Internal Server Error for url: https://uu858080-8053-38c4bebb.westc.seetacloud.com:8443/session/create
+91,roleplay,2,,,,0.2391,500 Server Error: Internal Server Error for url: https://uu858080-8053-38c4bebb.westc.seetacloud.com:8443/session/create
+92,roleplay,2,,,,0.3374,500 Server Error: Internal Server Error for url: https://uu858080-8053-38c4bebb.westc.seetacloud.com:8443/session/create
+101,reasoning,2,,,,0.2419,500 Server Error: Internal Server Error for url: https://uu858080-8053-38c4bebb.westc.seetacloud.com:8443/session/create
+102,reasoning,2,,,,0.2404,500 Server Error: Internal Server Error for url: https://uu858080-8053-38c4bebb.westc.seetacloud.com:8443/session/create
+111,math,2,,,,0.2401,500 Server Error: Internal Server Error for url: https://uu858080-8053-38c4bebb.westc.seetacloud.com:8443/session/create
+112,math,2,,,,0.2433,500 Server Error: Internal Server Error for url: https://uu858080-8053-38c4bebb.westc.seetacloud.com:8443/session/create
+121,coding,2,,,,0.2417,500 Server Error: Internal Server Error for url: https://uu858080-8053-38c4bebb.westc.seetacloud.com:8443/session/create
+122,coding,2,,,,0.2409,500 Server Error: Internal Server Error for url: https://uu858080-8053-38c4bebb.westc.seetacloud.com:8443/session/create
+131,extraction,2,,,,0.2677,500 Server Error: Internal Server Error for url: https://uu858080-8053-38c4bebb.westc.seetacloud.com:8443/session/create
+132,extraction,2,,,,0.2675,500 Server Error: Internal Server Error for url: https://uu858080-8053-38c4bebb.westc.seetacloud.com:8443/session/create
+141,stem,2,,,,0.2484,500 Server Error: Internal Server Error for url: https://uu858080-8053-38c4bebb.westc.seetacloud.com:8443/session/create
+142,stem,2,,,,0.3870,500 Server Error: Internal Server Error for url: https://uu858080-8053-38c4bebb.westc.seetacloud.com:8443/session/create
+151,humanities,2,,,,0.2418,500 Server Error: Internal Server Error for url: https://uu858080-8053-38c4bebb.westc.seetacloud.com:8443/session/create
+152,humanities,2,,,,0.2398,500 Server Error: Internal Server Error for url: https://uu858080-8053-38c4bebb.westc.seetacloud.com:8443/session/create

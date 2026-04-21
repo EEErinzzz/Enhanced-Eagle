@@ -1,0 +1,364 @@
+{\rtf1\ansi\ansicpg936\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red255\green255\blue255;\red224\green224\blue224;\red25\green29\blue39;}
+{\*\expandedcolortbl;;\csgenericrgb\c87761\c87761\c87761;\csgenericrgb\c9839\c11388\c15260\c95000;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww16740\viewh8400\viewkind0
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf2 \cb3 \CocoaLigature0 >>> [LinUCB_r1] /Users/erin/venvs/ea_env/bin/python -u -m local.mtbench_run --questions /Users/erin/Desktop/SDP2/EAGLE/EAGLE/data/mt_bench/question.jsonl --per-category 3 --categories writing --quiet --out results3/linucb_by_cat_writing_runs/LinUCB_r1.csv --answers-out results3/linucb_by_cat_writing_runs/LinUCB_r1.jsonl --linucb\
+\
+[draft_worker] loaded base lm_head.weight from HF: 152064\'d73584\
+[mtbench] start qid=81 category=writing turns=2\
+qid=81 category=writing turns=2 wall=61.82s sum_infer=59.96s per_turn=[34.49s, 25.46s]\
+  actions: L0:share=8% n=6 base=2.50 ret=0.700 verify=0.421s tps=8.315 | L1:share=34% n=27 base=1.93 ret=0.500 verify=0.335s tps=8.724 | L2:share=51% n=41 base=1.78 ret=0.300 verify=0.429s tps=6.482 | L3:share=2% n=2 base=1.50 ret=0.120 verify=2.818s tps=0.887 | Lx:share=5% n=4 base=1.50 ret=1.000 verify=0.461s tps=5.425\
+[mtbench] start qid=82 category=writing turns=2\
+qid=82 category=writing turns=2 wall=70.69s sum_infer=70.33s per_turn=[29.03s, 41.30s]\
+  actions: L0:share=2% n=2 base=1.00 ret=0.700 verify=0.958s tps=2.087 | L1:share=75% n=60 base=2.50 ret=0.500 verify=0.546s tps=6.407 | L2:share=20% n=16 base=1.81 ret=0.300 verify=0.384s tps=7.317 | L3:share=2% n=2 base=1.50 ret=0.120 verify=0.438s tps=5.711\
+[mtbench] start qid=83 category=writing turns=2\
+qid=83 category=writing turns=2 wall=67.21s sum_infer=66.92s per_turn=[27.42s, 39.49s]\
+  actions: L0:share=5% n=4 base=1.25 ret=0.700 verify=0.378s tps=5.958 | L1:share=60% n=48 base=2.35 ret=0.500 verify=0.509s tps=6.587 | L2:share=32% n=26 base=1.31 ret=0.300 verify=0.465s tps=4.963 | Lx:share=2% n=2 base=3.00 ret=1.000 verify=0.524s tps=7.633\
+\
+--- Summary ---\
+questions_ok: 3 / 3\
+mean time_total_wall_sec: 66.5734\
+stdev time_total_wall_sec: 4.4695\
+\
+Mean time_total_wall_sec by category:\
+  writing: 66.5734s (n=3)\
+\
+Action diagnostics (aggregated across all successful questions):\
+  L0:share=5% n=12 base=1.83 ret=0.700 verify=0.496s tps=5.712 | L1:share=56% n=135 base=2.33 ret=0.500 verify=0.491s tps=6.790 | L2:share=35% n=83 base=1.64 ret=0.300 verify=0.432s tps=6.113 | L3:share=2% n=4 base=1.50 ret=0.120 verify=1.628s tps=1.536 | Lx:share=2% n=6 base=2.00 ret=1.000 verify=0.482s tps=6.225\
+\
+Wrote: /Users/erin/Desktop/SDP2/EAGLE/results3/linucb_by_cat_writing_runs/LinUCB_r1.csv\
+Answers: /Users/erin/Desktop/SDP2/EAGLE/results3/linucb_by_cat_writing_runs/LinUCB_r1.jsonl\
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\
+You are using a model of type `qwen2` to instantiate a model of type `llama`. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.\
+Stopping stress workers...\
+MT-Bench tradeoff collection complete.\
+\
+questions=/Users/erin/Desktop/SDP2/EAGLE/EAGLE/data/mt_bench/question.jsonl\
+policies=LinUCB\
+repeats=1\
+stress_workers=2\
+run_metrics=results3/linucb_by_cat_writing_run_metrics.csv\
+policy_summary=results3/linucb_by_cat_writing_policy_summary.csv\
+flow_vs_quality_plot=results3/linucb_by_cat_writing_flow_vs_quality.png\
+tail_vs_quality_plot=results3/linucb_by_cat_writing_tailp95_vs_quality.png\
+\
+Quality proxy = weighted mean base_accept from aggregated action diagnostics.\
+Flow proxy = weighted mean retained_ratio from aggregated action diagnostics.\
+Tail latency = P95 of per-question time_total_wall_sec.\
+Starting 2 stress workers, warmup=15.0s\
+\
+>>> [LinUCB_r1] /Users/erin/venvs/ea_env/bin/python -u -m local.mtbench_run --questions /Users/erin/Desktop/SDP2/EAGLE/EAGLE/data/mt_bench/question.jsonl --per-category 3 --categories roleplay --quiet --out results3/linucb_by_cat_roleplay_runs/LinUCB_r1.csv --answers-out results3/linucb_by_cat_roleplay_runs/LinUCB_r1.jsonl --linucb\
+\
+[draft_worker] loaded base lm_head.weight from HF: 152064\'d73584\
+[mtbench] start qid=91 category=roleplay turns=2\
+qid=91 category=roleplay turns=2 wall=59.29s sum_infer=58.82s per_turn=[33.20s, 25.63s]\
+  actions: L0:share=5% n=4 base=1.50 ret=0.700 verify=0.352s tps=7.104 | L1:share=2% n=2 base=1.50 ret=0.500 verify=0.253s tps=9.892 | L2:share=76% n=61 base=2.26 ret=0.300 verify=0.360s tps=9.055 | L3:share=4% n=3 base=4.00 ret=0.120 verify=1.811s tps=2.761 | Lx:share=12% n=10 base=1.70 ret=1.000 verify=0.437s tps=6.180\
+[mtbench] start qid=92 category=roleplay turns=2\
+qid=92 category=roleplay turns=2 wall=56.88s sum_infer=56.51s per_turn=[26.41s, 30.10s]\
+  actions: L1:share=3% n=2 base=1.50 ret=0.500 verify=0.342s tps=7.318 | L2:share=87% n=55 base=1.98 ret=0.300 verify=0.443s tps=6.726 | L3:share=5% n=3 base=0.67 ret=0.120 verify=2.433s tps=0.685 | Lx:share=5% n=3 base=2.67 ret=1.000 verify=0.512s tps=7.155\
+[mtbench] start qid=93 category=roleplay turns=2\
+qid=93 category=roleplay turns=2 wall=54.01s sum_infer=53.12s per_turn=[21.61s, 31.51s]\
+  actions: L1:share=1% n=1 base=2.00 ret=0.500 verify=0.402s tps=7.455 | L2:share=99% n=79 base=1.89 ret=0.300 verify=0.340s tps=8.477\
+\
+--- Summary ---\
+questions_ok: 3 / 3\
+mean time_total_wall_sec: 56.7224\
+stdev time_total_wall_sec: 2.6430\
+\
+Mean time_total_wall_sec by category:\
+  roleplay: 56.7224s (n=3)\
+\
+Action diagnostics (aggregated across all successful questions):\
+  L0:share=2% n=4 base=1.50 ret=0.700 verify=0.352s tps=7.104 | L1:share=2% n=5 base=1.60 ret=0.500 verify=0.318s tps=8.170 | L2:share=87% n=195 base=2.03 ret=0.300 verify=0.376s tps=8.068 | L3:share=3% n=6 base=2.33 ret=0.120 verify=2.122s tps=1.571 | Lx:share=6% n=13 base=1.92 ret=1.000 verify=0.454s tps=6.434\
+\
+Wrote: /Users/erin/Desktop/SDP2/EAGLE/results3/linucb_by_cat_roleplay_runs/LinUCB_r1.csv\
+Answers: /Users/erin/Desktop/SDP2/EAGLE/results3/linucb_by_cat_roleplay_runs/LinUCB_r1.jsonl\
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\
+You are using a model of type `qwen2` to instantiate a model of type `llama`. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.\
+Stopping stress workers...\
+MT-Bench tradeoff collection complete.\
+\
+questions=/Users/erin/Desktop/SDP2/EAGLE/EAGLE/data/mt_bench/question.jsonl\
+policies=LinUCB\
+repeats=1\
+stress_workers=2\
+run_metrics=results3/linucb_by_cat_roleplay_run_metrics.csv\
+policy_summary=results3/linucb_by_cat_roleplay_policy_summary.csv\
+flow_vs_quality_plot=results3/linucb_by_cat_roleplay_flow_vs_quality.png\
+tail_vs_quality_plot=results3/linucb_by_cat_roleplay_tailp95_vs_quality.png\
+\
+Quality proxy = weighted mean base_accept from aggregated action diagnostics.\
+Flow proxy = weighted mean retained_ratio from aggregated action diagnostics.\
+Tail latency = P95 of per-question time_total_wall_sec.\
+Starting 2 stress workers, warmup=15.0s\
+\
+>>> [LinUCB_r1] /Users/erin/venvs/ea_env/bin/python -u -m local.mtbench_run --questions /Users/erin/Desktop/SDP2/EAGLE/EAGLE/data/mt_bench/question.jsonl --per-category 3 --categories reasoning --quiet --out results3/linucb_by_cat_reasoning_runs/LinUCB_r1.csv --answers-out results3/linucb_by_cat_reasoning_runs/LinUCB_r1.jsonl --linucb\
+\
+[draft_worker] loaded base lm_head.weight from HF: 152064\'d73584\
+[mtbench] start qid=101 category=reasoning turns=2\
+qid=101 category=reasoning turns=2 wall=28.84s sum_infer=28.30s per_turn=[7.71s, 20.59s]\
+  actions: L0:share=22% n=4 base=1.50 ret=0.700 verify=0.388s tps=6.444 | L1:share=28% n=5 base=2.40 ret=0.500 verify=1.356s tps=2.507 | L2:share=17% n=3 base=3.00 ret=0.300 verify=1.990s tps=2.010 | L3:share=17% n=3 base=4.00 ret=0.120 verify=0.264s tps=18.942 | Lx:share=17% n=3 base=2.00 ret=1.000 verify=0.510s tps=5.877\
+[mtbench] start qid=102 category=reasoning turns=2\
+qid=102 category=reasoning turns=2 wall=39.94s sum_infer=39.59s per_turn=[17.40s, 22.19s]\
+  actions: L0:share=13% n=7 base=1.57 ret=0.700 verify=0.311s tps=8.261 | L1:share=26% n=14 base=2.57 ret=0.500 verify=0.321s tps=11.116 | L2:share=52% n=28 base=2.43 ret=0.300 verify=0.355s tps=9.653 | L3:share=6% n=3 base=3.00 ret=0.120 verify=0.583s tps=6.859 | Lx:share=4% n=2 base=1.50 ret=1.000 verify=0.590s tps=4.237\
+[mtbench] start qid=103 category=reasoning turns=2\
+qid=103 category=reasoning turns=2 wall=61.28s sum_infer=60.93s per_turn=[34.55s, 26.38s]\
+  actions: L0:share=4% n=3 base=1.33 ret=0.700 verify=0.352s tps=6.632 | L1:share=9% n=7 base=2.57 ret=0.500 verify=1.203s tps=2.968 | L2:share=78% n=62 base=2.27 ret=0.300 verify=0.428s tps=7.643 | L3:share=9% n=7 base=3.14 ret=0.120 verify=0.267s tps=15.517 | Lx:share=1% n=1 base=3.00 ret=1.000 verify=0.623s tps=6.417\
+\
+--- Summary ---\
+questions_ok: 3 / 3\
+mean time_total_wall_sec: 43.3523\
+stdev time_total_wall_sec: 16.4876\
+\
+Mean time_total_wall_sec by category:\
+  reasoning: 43.3523s (n=3)\
+\
+Action diagnostics (aggregated across all successful questions):\
+  L0:share=9% n=14 base=1.50 ret=0.700 verify=0.342s tps=7.313 | L1:share=17% n=26 base=2.54 ret=0.500 verify=0.758s tps=4.669 | L2:share=61% n=93 base=2.34 ret=0.300 verify=0.457s tps=7.322 | L3:share=9% n=13 base=3.31 ret=0.120 verify=0.339s tps=12.697 | Lx:share=4% n=6 base=2.00 ret=1.000 verify=0.556s tps=5.397\
+\
+Wrote: /Users/erin/Desktop/SDP2/EAGLE/results3/linucb_by_cat_reasoning_runs/LinUCB_r1.csv\
+Answers: /Users/erin/Desktop/SDP2/EAGLE/results3/linucb_by_cat_reasoning_runs/LinUCB_r1.jsonl\
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\
+You are using a model of type `qwen2` to instantiate a model of type `llama`. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.\
+Stopping stress workers...\
+MT-Bench tradeoff collection complete.\
+\
+questions=/Users/erin/Desktop/SDP2/EAGLE/EAGLE/data/mt_bench/question.jsonl\
+policies=LinUCB\
+repeats=1\
+stress_workers=2\
+run_metrics=results3/linucb_by_cat_reasoning_run_metrics.csv\
+policy_summary=results3/linucb_by_cat_reasoning_policy_summary.csv\
+flow_vs_quality_plot=results3/linucb_by_cat_reasoning_flow_vs_quality.png\
+tail_vs_quality_plot=results3/linucb_by_cat_reasoning_tailp95_vs_quality.png\
+\
+Quality proxy = weighted mean base_accept from aggregated action diagnostics.\
+Flow proxy = weighted mean retained_ratio from aggregated action diagnostics.\
+Tail latency = P95 of per-question time_total_wall_sec.\
+Starting 2 stress workers, warmup=15.0s\
+\
+>>> [LinUCB_r1] /Users/erin/venvs/ea_env/bin/python -u -m local.mtbench_run --questions /Users/erin/Desktop/SDP2/EAGLE/EAGLE/data/mt_bench/question.jsonl --per-category 3 --categories math --quiet --out results3/linucb_by_cat_math_runs/LinUCB_r1.csv --answers-out results3/linucb_by_cat_math_runs/LinUCB_r1.jsonl --linucb\
+\
+[draft_worker] loaded base lm_head.weight from HF: 152064\'d73584\
+[mtbench] start qid=111 category=math turns=2\
+qid=111 category=math turns=2 wall=64.52s sum_infer=63.67s per_turn=[35.65s, 28.02s]\
+  actions: L0:share=12% n=10 base=3.80 ret=0.700 verify=0.947s tps=5.071 | L1:share=6% n=5 base=2.00 ret=0.500 verify=0.349s tps=8.592 | L2:share=76% n=61 base=2.66 ret=0.300 verify=0.380s tps=9.618 | L3:share=2% n=2 base=2.00 ret=0.120 verify=0.253s tps=11.855 | Lx:share=2% n=2 base=4.50 ret=1.000 verify=0.685s tps=8.029\
+[mtbench] start qid=112 category=math turns=2\
+qid=112 category=math turns=2 wall=30.66s sum_infer=30.14s per_turn=[15.22s, 14.92s]\
+  actions: L0:share=9% n=3 base=3.33 ret=0.700 verify=0.394s tps=10.993 | L1:share=6% n=2 base=5.00 ret=0.500 verify=1.219s tps=4.923 | L2:share=75% n=24 base=3.96 ret=0.300 verify=0.370s tps=13.386 | L3:share=6% n=2 base=3.50 ret=0.120 verify=0.213s tps=21.088 | Lx:share=3% n=1 base=2.00 ret=1.000 verify=0.386s tps=7.781\
+[mtbench] start qid=113 category=math turns=2\
+qid=113 category=math turns=2 wall=66.23s sum_infer=65.57s per_turn=[34.98s, 30.59s]\
+  actions: L0:share=18% n=14 base=2.14 ret=0.700 verify=0.356s tps=8.833 | L2:share=75% n=60 base=2.50 ret=0.300 verify=0.507s tps=6.901 | L3:share=2% n=2 base=1.00 ret=0.120 verify=0.294s tps=6.793 | Lx:share=5% n=4 base=2.50 ret=1.000 verify=0.477s tps=7.336\
+\
+--- Summary ---\
+questions_ok: 3 / 3\
+mean time_total_wall_sec: 53.8050\
+stdev time_total_wall_sec: 20.0601\
+\
+Mean time_total_wall_sec by category:\
+  math: 53.8050s (n=3)\
+\
+Action diagnostics (aggregated across all successful questions):\
+  L0:share=14% n=27 base=2.89 ret=0.700 verify=0.579s tps=6.718 | L1:share=4% n=7 base=2.86 ret=0.500 verify=0.598s tps=6.454 | L2:share=76% n=145 base=2.81 ret=0.300 verify=0.431s tps=8.831 | L3:share=3% n=6 base=2.17 ret=0.120 verify=0.254s tps=12.486 | Lx:share=4% n=7 base=3.00 ret=1.000 verify=0.523s tps=7.642\
+\
+Wrote: /Users/erin/Desktop/SDP2/EAGLE/results3/linucb_by_cat_math_runs/LinUCB_r1.csv\
+Answers: /Users/erin/Desktop/SDP2/EAGLE/results3/linucb_by_cat_math_runs/LinUCB_r1.jsonl\
+You are using a model of type `qwen2` to instantiate a model of type `llama`. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.\
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\
+Stopping stress workers...\
+MT-Bench tradeoff collection complete.\
+\
+questions=/Users/erin/Desktop/SDP2/EAGLE/EAGLE/data/mt_bench/question.jsonl\
+policies=LinUCB\
+repeats=1\
+stress_workers=2\
+run_metrics=results3/linucb_by_cat_math_run_metrics.csv\
+policy_summary=results3/linucb_by_cat_math_policy_summary.csv\
+flow_vs_quality_plot=results3/linucb_by_cat_math_flow_vs_quality.png\
+tail_vs_quality_plot=results3/linucb_by_cat_math_tailp95_vs_quality.png\
+\
+Quality proxy = weighted mean base_accept from aggregated action diagnostics.\
+Flow proxy = weighted mean retained_ratio from aggregated action diagnostics.\
+Tail latency = P95 of per-question time_total_wall_sec.\
+Starting 2 stress workers, warmup=15.0s\
+\
+>>> [LinUCB_r1] /Users/erin/venvs/ea_env/bin/python -u -m local.mtbench_run --questions /Users/erin/Desktop/SDP2/EAGLE/EAGLE/data/mt_bench/question.jsonl --per-category 3 --categories coding --quiet --out results3/linucb_by_cat_coding_runs/LinUCB_r1.csv --answers-out results3/linucb_by_cat_coding_runs/LinUCB_r1.jsonl --linucb\
+\
+[draft_worker] loaded base lm_head.weight from HF: 152064\'d73584\
+[mtbench] start qid=121 category=coding turns=2\
+qid=121 category=coding turns=2 wall=63.69s sum_infer=63.19s per_turn=[36.19s, 27.00s]\
+  actions: L0:share=10% n=8 base=2.50 ret=0.700 verify=0.384s tps=9.103 | L1:share=6% n=5 base=2.60 ret=0.500 verify=0.364s tps=9.895 | L2:share=72% n=58 base=2.66 ret=0.300 verify=0.498s tps=7.334 | L3:share=5% n=4 base=4.25 ret=0.120 verify=0.264s tps=19.918 | Lx:share=6% n=5 base=3.60 ret=1.000 verify=0.540s tps=8.517\
+[mtbench] start qid=122 category=coding turns=2\
+qid=122 category=coding turns=2 wall=64.95s sum_infer=59.84s per_turn=[26.13s, 33.71s]\
+  actions: L0:share=4% n=3 base=2.67 ret=0.700 verify=0.696s tps=5.265 | L1:share=1% n=1 base=1.00 ret=0.500 verify=0.316s tps=6.325 | L2:share=82% n=66 base=2.76 ret=0.300 verify=0.386s tps=9.729 | L3:share=12% n=10 base=3.10 ret=0.120 verify=0.768s tps=5.342\
+[mtbench] start qid=123 category=coding turns=2\
+qid=123 category=coding turns=2 wall=60.22s sum_infer=59.64s per_turn=[22.63s, 37.01s]\
+  actions: L0:share=6% n=5 base=2.00 ret=0.700 verify=0.456s tps=6.585 | L1:share=4% n=3 base=2.33 ret=0.500 verify=0.633s tps=5.263 | L2:share=79% n=63 base=2.24 ret=0.300 verify=0.407s tps=7.962 | L3:share=10% n=8 base=2.50 ret=0.120 verify=0.840s tps=4.166 | Lx:share=1% n=1 base=0.00 ret=1.000 verify=0.522s tps=1.917\
+\
+--- Summary ---\
+questions_ok: 3 / 3\
+mean time_total_wall_sec: 62.9553\
+stdev time_total_wall_sec: 2.4503\
+\
+Mean time_total_wall_sec by category:\
+  coding: 62.9553s (n=3)\
+\
+Action diagnostics (aggregated across all successful questions):\
+  L0:share=7% n=16 base=2.38 ret=0.700 verify=0.465s tps=7.255 | L1:share=4% n=9 base=2.33 ret=0.500 verify=0.448s tps=7.434 | L2:share=78% n=187 base=2.55 ret=0.300 verify=0.428s tps=8.298 | L3:share=9% n=22 base=3.09 ret=0.120 verify=0.702s tps=5.825 | Lx:share=2% n=6 base=3.00 ret=1.000 verify=0.537s tps=7.448\
+\
+Wrote: /Users/erin/Desktop/SDP2/EAGLE/results3/linucb_by_cat_coding_runs/LinUCB_r1.csv\
+Answers: /Users/erin/Desktop/SDP2/EAGLE/results3/linucb_by_cat_coding_runs/LinUCB_r1.jsonl\
+You are using a model of type `qwen2` to instantiate a model of type `llama`. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.\
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\
+Stopping stress workers...\
+MT-Bench tradeoff collection complete.\
+\
+questions=/Users/erin/Desktop/SDP2/EAGLE/EAGLE/data/mt_bench/question.jsonl\
+policies=LinUCB\
+repeats=1\
+stress_workers=2\
+run_metrics=results3/linucb_by_cat_coding_run_metrics.csv\
+policy_summary=results3/linucb_by_cat_coding_policy_summary.csv\
+flow_vs_quality_plot=results3/linucb_by_cat_coding_flow_vs_quality.png\
+tail_vs_quality_plot=results3/linucb_by_cat_coding_tailp95_vs_quality.png\
+\
+Quality proxy = weighted mean base_accept from aggregated action diagnostics.\
+Flow proxy = weighted mean retained_ratio from aggregated action diagnostics.\
+Tail latency = P95 of per-question time_total_wall_sec.\
+Starting 2 stress workers, warmup=15.0s\
+\
+>>> [LinUCB_r1] /Users/erin/venvs/ea_env/bin/python -u -m local.mtbench_run --questions /Users/erin/Desktop/SDP2/EAGLE/EAGLE/data/mt_bench/question.jsonl --per-category 3 --categories extraction --quiet --out results3/linucb_by_cat_extraction_runs/LinUCB_r1.csv --answers-out results3/linucb_by_cat_extraction_runs/LinUCB_r1.jsonl --linucb\
+\
+[draft_worker] loaded base lm_head.weight from HF: 152064\'d73584\
+[mtbench] start qid=131 category=extraction turns=2\
+qid=131 category=extraction turns=2 wall=40.50s sum_infer=39.96s per_turn=[8.49s, 31.46s]\
+  actions: L0:share=11% n=3 base=2.67 ret=0.700 verify=0.473s tps=7.757 | L1:share=7% n=2 base=1.00 ret=0.500 verify=2.668s tps=0.750 | L2:share=52% n=14 base=2.07 ret=0.300 verify=0.327s tps=9.388 | L3:share=19% n=5 base=3.00 ret=0.120 verify=1.271s tps=3.148 | Lx:share=11% n=3 base=3.00 ret=1.000 verify=0.535s tps=7.476\
+[mtbench] start qid=132 category=extraction turns=2\
+qid=132 category=extraction turns=2 wall=23.85s sum_infer=23.61s per_turn=[8.21s, 15.40s]\
+  actions: L1:share=8% n=1 base=0.00 ret=0.500 verify=0.216s tps=4.626 | L2:share=85% n=11 base=1.27 ret=0.300 verify=0.328s tps=6.923 | L3:share=8% n=1 base=1.00 ret=0.120 verify=0.245s tps=8.162\
+[mtbench] start qid=133 category=extraction turns=2\
+qid=133 category=extraction turns=2 wall=51.09s sum_infer=nans per_turn=[]\
+\
+--- Summary ---\
+questions_ok: 2 / 3\
+mean time_total_wall_sec: 32.1743\
+stdev time_total_wall_sec: 11.7692\
+\
+Mean time_total_wall_sec by category:\
+  extraction: 32.1743s (n=2)\
+\
+Action diagnostics (aggregated across all successful questions):\
+  L0:share=8% n=3 base=2.67 ret=0.700 verify=0.473s tps=7.757 | L1:share=8% n=3 base=0.67 ret=0.500 verify=1.850s tps=0.901 | L2:share=62% n=25 base=1.72 ret=0.300 verify=0.328s tps=8.301 | L3:share=15% n=6 base=2.67 ret=0.120 verify=1.100s tps=3.335 | Lx:share=8% n=3 base=3.00 ret=1.000 verify=0.535s tps=7.476\
+\
+Wrote: /Users/erin/Desktop/SDP2/EAGLE/results3/linucb_by_cat_extraction_runs/LinUCB_r1.csv\
+Answers: /Users/erin/Desktop/SDP2/EAGLE/results3/linucb_by_cat_extraction_runs/LinUCB_r1.jsonl\
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\
+You are using a model of type `qwen2` to instantiate a model of type `llama`. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.\
+Stopping stress workers...\
+MT-Bench tradeoff collection complete.\
+\
+questions=/Users/erin/Desktop/SDP2/EAGLE/EAGLE/data/mt_bench/question.jsonl\
+policies=LinUCB\
+repeats=1\
+stress_workers=2\
+run_metrics=results3/linucb_by_cat_extraction_run_metrics.csv\
+policy_summary=results3/linucb_by_cat_extraction_policy_summary.csv\
+flow_vs_quality_plot=results3/linucb_by_cat_extraction_flow_vs_quality.png\
+tail_vs_quality_plot=results3/linucb_by_cat_extraction_tailp95_vs_quality.png\
+\
+Quality proxy = weighted mean base_accept from aggregated action diagnostics.\
+Flow proxy = weighted mean retained_ratio from aggregated action diagnostics.\
+Tail latency = P95 of per-question time_total_wall_sec.\
+Starting 2 stress workers, warmup=15.0s\
+\
+>>> [LinUCB_r1] /Users/erin/venvs/ea_env/bin/python -u -m local.mtbench_run --questions /Users/erin/Desktop/SDP2/EAGLE/EAGLE/data/mt_bench/question.jsonl --per-category 3 --categories stem --quiet --out results3/linucb_by_cat_stem_runs/LinUCB_r1.csv --answers-out results3/linucb_by_cat_stem_runs/LinUCB_r1.jsonl --linucb\
+\
+[draft_worker] loaded base lm_head.weight from HF: 152064\'d73584\
+[mtbench] start qid=141 category=stem turns=2\
+qid=141 category=stem turns=2 wall=57.87s sum_infer=57.20s per_turn=[33.45s, 23.75s]\
+  actions: L0:share=6% n=5 base=3.00 ret=0.700 verify=0.449s tps=8.915 | L1:share=4% n=3 base=1.33 ret=0.500 verify=0.332s tps=7.037 | L2:share=75% n=60 base=2.07 ret=0.300 verify=0.366s tps=8.383 | L3:share=8% n=6 base=3.83 ret=0.120 verify=0.985s tps=4.909 | Lx:share=8% n=6 base=1.50 ret=1.000 verify=0.403s tps=6.197\
+[mtbench] start qid=142 category=stem turns=2\
+qid=142 category=stem turns=2 wall=66.64s sum_infer=66.34s per_turn=[27.92s, 38.43s]\
+  actions: L0:share=1% n=1 base=2.00 ret=0.700 verify=0.756s tps=3.969 | L1:share=8% n=6 base=2.17 ret=0.500 verify=0.366s tps=8.650 | L2:share=81% n=65 base=1.98 ret=0.300 verify=0.436s tps=6.852 | L3:share=10% n=8 base=2.38 ret=0.120 verify=1.079s tps=3.127\
+[mtbench] start qid=143 category=stem turns=2\
+qid=143 category=stem turns=2 wall=63.67s sum_infer=63.30s per_turn=[23.41s, 39.89s]\
+  actions: L0:share=1% n=1 base=0.00 ret=0.700 verify=0.294s tps=3.397 | L1:share=1% n=1 base=0.00 ret=0.500 verify=0.230s tps=4.344 | L2:share=89% n=71 base=1.99 ret=0.300 verify=0.471s tps=6.340 | L3:share=5% n=4 base=3.25 ret=0.120 verify=0.292s tps=14.531 | Lx:share=4% n=3 base=2.00 ret=1.000 verify=0.417s tps=7.189\
+\
+--- Summary ---\
+questions_ok: 3 / 3\
+mean time_total_wall_sec: 62.7254\
+stdev time_total_wall_sec: 4.4630\
+\
+Mean time_total_wall_sec by category:\
+  stem: 62.7254s (n=3)\
+\
+Action diagnostics (aggregated across all successful questions):\
+  L0:share=3% n=7 base=2.43 ret=0.700 verify=0.471s tps=7.287 | L1:share=4% n=10 base=1.70 ret=0.500 verify=0.342s tps=7.891 | L2:share=82% n=196 base=2.01 ret=0.300 verify=0.427s tps=7.049 | L3:share=8% n=18 base=3.06 ret=0.120 verify=0.873s tps=4.646 | Lx:share=4% n=9 base=1.67 ret=1.000 verify=0.408s tps=6.535\
+\
+Wrote: /Users/erin/Desktop/SDP2/EAGLE/results3/linucb_by_cat_stem_runs/LinUCB_r1.csv\
+Answers: /Users/erin/Desktop/SDP2/EAGLE/results3/linucb_by_cat_stem_runs/LinUCB_r1.jsonl\
+You are using a model of type `qwen2` to instantiate a model of type `llama`. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.\
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\
+Stopping stress workers...\
+MT-Bench tradeoff collection complete.\
+\
+questions=/Users/erin/Desktop/SDP2/EAGLE/EAGLE/data/mt_bench/question.jsonl\
+policies=LinUCB\
+repeats=1\
+stress_workers=2\
+run_metrics=results3/linucb_by_cat_stem_run_metrics.csv\
+policy_summary=results3/linucb_by_cat_stem_policy_summary.csv\
+flow_vs_quality_plot=results3/linucb_by_cat_stem_flow_vs_quality.png\
+tail_vs_quality_plot=results3/linucb_by_cat_stem_tailp95_vs_quality.png\
+\
+Quality proxy = weighted mean base_accept from aggregated action diagnostics.\
+Flow proxy = weighted mean retained_ratio from aggregated action diagnostics.\
+Tail latency = P95 of per-question time_total_wall_sec.\
+Starting 2 stress workers, warmup=15.0s\
+\
+>>> [LinUCB_r1] /Users/erin/venvs/ea_env/bin/python -u -m local.mtbench_run --questions /Users/erin/Desktop/SDP2/EAGLE/EAGLE/data/mt_bench/question.jsonl --per-category 3 --categories humanities --quiet --out results3/linucb_by_cat_humanities_runs/LinUCB_r1.csv --answers-out results3/linucb_by_cat_humanities_runs/LinUCB_r1.jsonl --linucb\
+\
+[draft_worker] loaded base lm_head.weight from HF: 152064\'d73584\
+[mtbench] start qid=151 category=humanities turns=2\
+qid=151 category=humanities turns=2 wall=62.60s sum_infer=61.68s per_turn=[34.42s, 27.27s]\
+  actions: L0:share=5% n=4 base=2.50 ret=0.700 verify=0.463s tps=7.560 | L1:share=5% n=4 base=1.00 ret=0.500 verify=0.252s tps=7.934 | L2:share=74% n=59 base=2.07 ret=0.300 verify=0.443s tps=6.928 | L3:share=4% n=3 base=3.33 ret=0.120 verify=0.252s tps=17.191 | Lx:share=12% n=10 base=2.20 ret=1.000 verify=0.443s tps=7.227\
+[mtbench] start qid=152 category=humanities turns=2\
+qid=152 category=humanities turns=2 wall=64.20s sum_infer=63.83s per_turn=[25.32s, 38.51s]\
+  actions: L0:share=14% n=11 base=1.82 ret=0.700 verify=0.882s tps=3.196 | L1:share=24% n=19 base=1.89 ret=0.500 verify=0.353s tps=8.208 | L2:share=54% n=43 base=2.37 ret=0.300 verify=0.358s tps=9.409 | L3:share=4% n=3 base=2.33 ret=0.120 verify=0.299s tps=11.139 | Lx:share=5% n=4 base=1.25 ret=1.000 verify=1.687s tps=1.334\
+[mtbench] start qid=153 category=humanities turns=2\
+qid=153 category=humanities turns=2 wall=61.33s sum_infer=61.06s per_turn=[22.70s, 38.36s]\
+  actions: L2:share=91% n=73 base=2.01 ret=0.300 verify=0.452s tps=6.662 | L3:share=9% n=7 base=3.29 ret=0.120 verify=0.363s tps=11.805\
+\
+--- Summary ---\
+questions_ok: 3 / 3\
+mean time_total_wall_sec: 62.7100\
+stdev time_total_wall_sec: 1.4400\
+\
+Mean time_total_wall_sec by category:\
+  humanities: 62.7100s (n=3)\
+\
+Action diagnostics (aggregated across all successful questions):\
+  L0:share=6% n=15 base=2.00 ret=0.700 verify=0.770s tps=3.895 | L1:share=10% n=23 base=1.74 ret=0.500 verify=0.335s tps=8.172 | L2:share=73% n=175 base=2.12 ret=0.300 verify=0.426s tps=7.323 | L3:share=5% n=13 base=3.08 ret=0.120 verify=0.323s tps=12.634 | Lx:share=6% n=14 base=1.93 ret=1.000 verify=0.798s tps=3.668\
+\
+Wrote: /Users/erin/Desktop/SDP2/EAGLE/results3/linucb_by_cat_humanities_runs/LinUCB_r1.csv\
+Answers: /Users/erin/Desktop/SDP2/EAGLE/results3/linucb_by_cat_humanities_runs/LinUCB_r1.jsonl\
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\
+You are using a model of type `qwen2` to instantiate a model of type `llama`. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.\
+Stopping stress workers...\
+MT-Bench tradeoff collection complete.\
+\
+questions=/Users/erin/Desktop/SDP2/EAGLE/EAGLE/data/mt_bench/question.jsonl\
+policies=LinUCB\
+repeats=1\
+stress_workers=2\
+run_metrics=results3/linucb_by_cat_humanities_run_metrics.csv\
+policy_summary=results3/linucb_by_cat_humanities_policy_summary.csv\
+flow_vs_quality_plot=results3/linucb_by_cat_humanities_flow_vs_quality.png\
+tail_vs_quality_plot=results3/linucb_by_cat_humanities_tailp95_vs_quality.png\
+\
+Quality proxy = weighted mean base_accept from aggregated action diagnostics.\
+Flow proxy = weighted mean retained_ratio from aggregated action diagnostics.\
+Tail latency = P95 of per-question time_total_wall_sec.}

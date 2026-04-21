@@ -1,0 +1,2 @@
+policy,n_runs_ok,mean_wall_sec_mean,mean_wall_sec_std,p95_wall_sec_mean,p95_wall_sec_std,quality_base_accept_mean,quality_base_accept_std,flow_retained_ratio_mean,flow_retained_ratio_std,verify_round_sec_mean,verify_round_sec_std,verify_tps_mean,verify_tps_std
+LinUCB,1,53.80503333333334,0.0,66.05965,0.0,2.81,0.0,0.38343750000000004,0.0,0.4557239583333333,0.0,8.518067708333332,0.0

@@ -1,0 +1,2 @@
+policy,repeat,exit_code,n_ok,mean_wall_sec,p95_wall_sec,p99_wall_sec,verify_rounds,quality_base_accept,flow_retained_ratio,verify_round_sec,verify_tps,csv_path,log_path
+LinUCB,1,0,3,62.9553,64.82785,64.92901,240,2.5911666666666666,0.33516666666666667,0.45905833333333335,7.948125000000001,results3/linucb_by_cat_coding_runs/LinUCB_r1.csv,results3/linucb_by_cat_coding_runs/LinUCB_r1.log

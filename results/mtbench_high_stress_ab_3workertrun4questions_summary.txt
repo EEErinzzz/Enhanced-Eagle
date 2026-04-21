@@ -1,0 +1,30 @@
+Paired MT-Bench (LinUCB - Lx), positive delta means LinUCB slower unless noted.
+
+stress_workers=3
+Lx exit_code=0 LinUCB exit_code=0
+
+[Lx]
+  mean time_total_wall_sec: 46.47905
+  mean time_sum_turns_sec:  45.540825
+  mean_base_accept (weighted by verify rounds): 2.4
+
+[LinUCB]
+  mean time_total_wall_sec: 43.19965
+  mean time_sum_turns_sec:  41.9973625
+  mean_base_accept (weighted by verify rounds): 2.4179615384615385
+
+[Paired delta LinUCB - Lx] (same question_id)
+  wall: mean_delta=-3.279399999999999 n_pairs=8
+  sum_turns: mean_delta=-3.5434624999999995 n_pairs=8
+  mean_base_accept: delta=0.017961538461538584  (positive => LinUCB higher accept on average)
+
+Interpretation: negative mean_delta on wall/sum_turns => LinUCB faster.
+mean_base_accept uses the aggregated Action diagnostics line from mtbench stdout (sum_i n_i*base_i / sum_i n_i). If missing, run produced no global action block.
+
+files:
+  results/mtbench_high_stress_ab_3workertrun4questions_Lx.csv
+  results/mtbench_high_stress_ab_3workertrun4questions_Lx.jsonl
+  results/mtbench_high_stress_ab_3workertrun4questions_LinUCB.csv
+  results/mtbench_high_stress_ab_3workertrun4questions_LinUCB.jsonl
+  results/mtbench_high_stress_ab_3workertrun4questions_Lx_mtbench.log
+  results/mtbench_high_stress_ab_3workertrun4questions_LinUCB_mtbench.log
